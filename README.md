@@ -26,10 +26,6 @@ Under each release, take the file named **PZCreator-(version)-release.zip**. The
 
 English, German, Russian, French, Spanish, Korean, and Strewberrie.
 
-## What it does on the internet
-
-PZCreator reads one small file on pzcreator.com (`version.txt`) to see if there is a newer version. It opens web pages only when you click a link.
-
 ## License
 
 PZCreator is free for personal and non-commercial use. It is **closed source**: the source code is not in this repository. See [LICENSE.txt](LICENSE.txt).
