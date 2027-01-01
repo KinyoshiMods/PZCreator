@@ -1,0 +1,29 @@
+PZCreator License of Use
+Copyright (c) 2026-2027 KinyoshiMods. All Rights Reserved.
+
+PZCreator is proprietary software, free to use for personal and non-commercial
+purposes. You may use this tool to develop mods for Project Zomboid.
+
+You may not redistribute, sell, sublicense, or modify this software without
+prior written permission from KinyoshiMods. All rights not expressly granted
+are reserved.
+
+YOUR MODS
+Mods created with PZCreator are your property. PZCreator does not claim any
+ownership, copyright, or license over mods you create using this tool.
+You are solely responsible for your mods, including compliance with The Indie
+Stone's Terms & Conditions and Modding Policy. The Modding Policy also covers
+other people's work: only load and copy from mods you made or have permission
+to use.
+
+THIRD-PARTY PARTS
+Parts of this software were made by others and stay under their own licenses.
+Nothing above limits the rights those licenses give you. They are listed in
+THIRD-PARTY-NOTICES.md, with the full texts in the "licenses" folder.
+
+DISCLAIMER
+This software is not affiliated with, endorsed by, or sponsored by The Indie
+Stone. It is an unofficial fan-made tool for Project Zomboid, created for
+non-commercial purposes. It is provided as-is, without warranty of any kind.
+All trademarks, copyrights, and intellectual property rights to Project Zomboid
+and related assets remain the sole property of The Indie Stone Limited.

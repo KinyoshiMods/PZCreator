@@ -1,0 +1,17 @@
+Third-Party Libraries under the Creative Commons Attribution 4.0 International License
+=====================================================================================
+
+This project uses the following third-party library under the Creative Commons Attribution 4.0
+International Public License (CC BY 4.0). Its attribution is below; the license text
+(CC-BY-4.0-LEGALCODE.txt, https://creativecommons.org/licenses/by/4.0/legalcode) follows it.
+
+--------------------------------------------------------------------------------
+J-Ogg
+https://github.com/stephengold/j-ogg-all (j-ogg-all 1.0.6, the build PZCreator uses)
+
+Copyright 2002 Tor-Einar Jarnbjo
+
+The audio player in this software uses the J-Ogg library available from the GitHub link above and copyrighted by Tor-Einar Jarnbjo.
+
+PZCreator uses it unchanged, to play Ogg Vorbis files in the PZC Audio Player.
+================================================================================
