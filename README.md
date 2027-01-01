@@ -24,7 +24,7 @@ Under each release, take the file named **PZCreator-(version)-release.zip**. The
 
 ## Languages
 
-English, German, Russian, French, Spanish, Korean, and Strewberrie.
+English, German, Russian, French, Spanish, Korean.
 
 ## License
 
