@@ -6,7 +6,7 @@ An unofficial mod maker for Project Zomboid Build 42. Make items, clothing, vehi
 
 ## Download
 
-Get the newest zip from [Releases](../../releases/latest), or from [pzcreator.com](https://pzcreator.com).
+Get the newest zip from [Releases](../../releases/latest).
 
 Under each release, take the file named **PZCreator-(version)-release.zip**. The two "Source code" files are added by GitHub and hold only this page and the licenses, not the program.
 
