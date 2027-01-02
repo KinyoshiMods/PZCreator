@@ -1,7 +1,7 @@
 Third-Party Libraries under the MIT License
 ===========================================
 
-These small libraries can be built into the Assimp 5.4.3 and LWJGL 3.3.6 libraries that come with
+These small libraries can be built into the Assimp 6.0.5 and LWJGL 3.4.3 libraries that come with
 PZCreator. Their copyright lines and license texts are below.
 
 --------------------------------------------------------------------------------
@@ -59,7 +59,7 @@ https://pugixml.org/ (built into Assimp)
 
 MIT License
 
-Copyright (c) 2006-2024 Arseny Kapoulkine
+Copyright (c) 2006-2026 Arseny Kapoulkine
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation

@@ -6,7 +6,7 @@ An unofficial mod maker for Project Zomboid Build 42. Make items, clothing, vehi
 
 ## Download
 
-Get the newest zip from [Releases](../../releases/latest).
+Get the newest zip from [Releases](../../releases/latest), or from [pzcreator.com](https://pzcreator.com).
 
 Under each release, take the file named **PZCreator-(version)-release.zip**. The two "Source code" files are added by GitHub and hold only this page and the licenses, not the program.
 
@@ -24,7 +24,11 @@ Under each release, take the file named **PZCreator-(version)-release.zip**. The
 
 ## Languages
 
-English, German, Russian, French, Spanish, Korean.
+English, German, Russian, French, Spanish, Korean, and Strewberrie.
+
+## What it does on the internet
+
+PZCreator reads one small file on pzcreator.com (`version.txt`) to see if there is a newer version. It opens web pages only when you click a link.
 
 ## License
 
